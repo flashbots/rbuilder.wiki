@@ -17,7 +17,7 @@ We recommend to run Reth + CL on a server, and setup a remote development enviro
 
 #### Working on a remote server
 
-- Clone the rbuilder repository: `git clone git@github.com:flashbots/rbuilder-private.git rbuilder-YOURNAME`
+- Clone the rbuilder repository: `git clone git@github.com:flashbots/rbuilder.git rbuilder-YOURNAME`
 - Open that directory with [VS Code Remote Development](https://code.visualstudio.com/docs/remote/ssh)
 - Install VS Code extensions
   - https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer
@@ -82,7 +82,7 @@ drwxrwxr-x  109 ubuntu ubuntu  12K Jun 20 21:00 incremental
 
 # Config file
 
-All settings are configured in a toml file, for instance [`config-backtest-example.toml`](https://github.com/flashbots/rbuilder-private/blob/main/config-backtest-example.toml).
+All settings are configured in a toml file, for instance [`config-backtest-example.toml`](https://github.com/flashbots/rbuilder/blob/main/config-backtest-example.toml).
 
 Make a copy of `config-backtest-example.toml`:
 
