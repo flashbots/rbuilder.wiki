@@ -37,7 +37,7 @@ First of all, decide on a new target version number (i.e. `v0.7.0`).
 
 Create an issue tracking the release (if needed):
 
-https://github.com/flashbots/rbuilder-private/issues/new?title=Release%20v0.7.0
+https://github.com/flashbots/rbuilder/issues/new?title=Release%20v0.7.0
 
 That issue can be used to track and communicate the plan and overall progress.
 
@@ -82,6 +82,6 @@ After successfully testing the release candidate, create a final release tag (`v
     git push origin v0.7.0
     ```
 4. Push the tag to the repository
-5. [`Release` CI](https://github.com/flashbots/rbuilder-private/blob/main/.github/workflows/release.yaml) will run to build the binaries and Docker image, and to create a draft release on GitHub. See the CI output for a direct link.
+5. [`Release` CI](https://github.com/flashbots/rbuilder/blob/main/.github/workflows/release.yaml) will run to build the binaries and Docker image, and to create a draft release on GitHub. See the CI output for a direct link.
 6. Manually prepare nice release notes (they are a product announcement, and sent out to all subscribers by email!)
 7. Publish
