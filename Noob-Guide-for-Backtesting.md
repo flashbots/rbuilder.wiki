@@ -82,7 +82,7 @@ drwxrwxr-x  109 ubuntu ubuntu  12K Jun 20 21:00 incremental
 
 # Config file
 
-All settings are configured in a toml file, for instance [`config-backtest-example.toml`](https://github.com/flashbots/rbuilder/blob/main/config-backtest-example.toml).
+All settings are configured in a toml file, for instance [`config-backtest-example.toml`](https://github.com/flashbots/rbuilder/blob/develop/config-backtest-example.toml).
 
 Make a copy of `config-backtest-example.toml`:
 
